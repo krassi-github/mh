@@ -73,7 +73,7 @@ class Form1(Form1Template):
 
     tot = Data.green_cntr + Data.orange_cntr + Data.red_cntr
     if not tot:
-      print(f"from Forms1.show_summary() {Data.bp_summary}")
+      #print(f"from Forms1.show_summary() {Data.bp_summary}")
       tot = 1
 
     self.lb_31.text = "        "
